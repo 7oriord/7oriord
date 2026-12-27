@@ -2,7 +2,7 @@
   
 ![](https://cdn.phototourl.com/member/2026-10-26-5e0ec7f0-5b22-4848-86e4-0c5044673a04.png)
 
-[๑ᥲᥣ᥆rі mᥡ loveꨄ](https://rentry.org/sharkittyarts)
+[๑love ` rᥱᥒ𝗍rᥡ ᑲᥡ ᥣᥙkᥱꨄ](https://rentry.co/torim)
 <!--
 **7oriord/7oriord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
